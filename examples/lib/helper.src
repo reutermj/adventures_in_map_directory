@@ -1,0 +1,10 @@
+// helper.src - additional helper functions
+import examples/core/base.src
+
+def format(value):
+    log("formatting: " + value)
+    return String(value)
+
+def validate(input):
+    assert(input != null)
+    return Ok()

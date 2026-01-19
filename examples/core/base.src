@@ -1,0 +1,16 @@
+// base.src - foundational utilities with no dependencies
+
+def log(message):
+    return print(message)
+
+def assert(condition):
+    if not condition:
+        return Error("Assertion failed")
+    return Ok()
+// base mod
+// modified
+// base change
+// another base change
+// test change Mon Jan 19 17:22:01 UTC 2026
+// transitive test change
+// subdirectory test

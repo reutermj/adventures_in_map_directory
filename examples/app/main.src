@@ -1,0 +1,8 @@
+// main.src - application entry point
+import examples/lib/utils.src
+import examples/core/types.src
+
+def main():
+    result = helper()
+    user = User{id: 1, name: "Alice"}
+    return Ok(result)

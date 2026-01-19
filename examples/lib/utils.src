@@ -1,0 +1,10 @@
+// utils.src - utility functions
+import examples/core/base.src
+
+def helper():
+    log("helper called")
+    return Ok()
+
+def process(data):
+    assert(data != null)
+    return transform(data)

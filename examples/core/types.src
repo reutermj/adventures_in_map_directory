@@ -1,0 +1,14 @@
+// types.src - core type definitions with no dependencies
+
+type Result = Ok | Error
+
+type User = {
+    id: Int,
+    name: String,
+}
+// Modified
+// second mod
+// third
+// types only
+// another change
+// independent change

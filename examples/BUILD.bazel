@@ -1,0 +1,12 @@
+load("//mod:defs.bzl", "mod_library")
+
+mod_library(
+    name = "examples",
+    srcs = [
+        "app/main.src",
+        "core/base.src",
+        "core/types.src",
+        "lib/helper.src",
+        "lib/utils.src",
+    ],
+)

@@ -1,0 +1,12 @@
+load("@rules_go//go:def.bzl", "go_binary")
+
+go_binary(
+    name = "srcc",
+    srcs = [
+        "compile.go",
+        "deps.go",
+        "main.go",
+        "resolver.go",
+    ],
+    visibility = ["//visibility:public"],
+)
